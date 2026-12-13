@@ -1,21 +1,17 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Favour Okoh
 ===================================================================================================================================
 
-Founder of Budgetify AI | Senior Full-stack Software Engineer 
+Budgetify AI | Senior Full-stack AI Engineer 
 --------------------------
-www.BudgetifyAI.com - an AI-powered personal finance product focused on helping individuals and small business owners stop overspending and debt, and make better financial decisions.
+www.BudgetifyAI.com - helping individuals and small business owners grow their money, stop overspending and debt, and make better financial decisions.
 
-I’m a full-stack engineer with 6+ years of experience building products across fintech, AI systems, automation, and developer tooling. Most of my advanced startup and client work are private, but this profile showcases selected public projects, experiments, and tools that reflect how I think and build.
+I’m a full-stack engineer with 7+ years of experience building products across agents, fintech, AI systems, automation, and developer tooling. Most of my advanced startup and client work are private, but this profile showcases selected public projects, experiments, and tools that reflect how I think and build.
 
 ## What I’m working on
 
 * Building Budgetify AI
-* Designing AI-powered workflows and product systems
+* Designing AI-powered agent workflows and product systems
 * Shipping end-to-end products with React, TypeScript, Node.js, and Python
-
-## Current focus
-
-Fintech, AI applications, workflow automation, product engineering
 
 **Website**: [Budgetify AI](https://budgetifyai.com)
 **LinkedIn**: [Profile](https://www.linkedin.com/in/favour-okoh/) 
